@@ -1,0 +1,13 @@
+time,command,solution_sha,outcome
+2026-12-09T12:17:40+07:00,predict A,6ace4652b006,ok
+2026-12-09T12:18:43+07:00,A,6ace4652b006,ok; lần 1; chọn σa 8 · σR×3
+2026-12-09T12:20:07+07:00,predict B,6ace4652b006,ok
+2026-12-09T12:22:18+07:00,B,6ace4652b006,ok; lần 1; chọn + ByteTrack 2 tầng
+2026-12-09T12:24:00+07:00,predict C,6ace4652b006,ok
+2026-12-09T12:28:16+07:00,C,6ace4652b006,ok; lần 1; chọn n_init 1 · max_age 10
+2026-12-09T12:39:08+07:00,predict D,6ace4652b006,ok
+2026-12-09T12:48:36+07:00,D,6ace4652b006,ok; tuning; max-age-6
+2026-12-09T13:01:27+07:00,D --final,6ace4652b006,ok; max-age-6
+2026-12-09T13:21:12+07:00,diagnose tuning,6ace4652b006,ok; cấu hình D max-age-6
+2026-12-09T13:21:12+07:00,diagnose,6ace4652b006,error: UnicodeEncodeError: 'charmap' codec can't encode character '\u1ea5' in position 13: character maps to <undefined>
+2026-12-09T13:21:24+07:00,diagnose tuning,6ace4652b006,ok; cấu hình D max-age-6
